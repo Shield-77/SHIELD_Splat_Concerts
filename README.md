@@ -34,6 +34,12 @@ Explore a detailed 3D concert featuring Pearl and Marina, smooth cameras, charac
 
 Open the appropriate HTML builder, select your local resource folders and generate a standalone concert HTML. A recent browser with WebGL 2 and Web Audio support is recommended. Everything runs locally, without a server or installation. Performance depends on hardware and browser support.
 
+### Performance (and a little reality check)
+
+SP1 was tested on Windows 10, Windows 11 and ChromeOS. 8 GB of RAM is recommended, not mandatory. SP2 has already reached 60 FPS at the 1080p setting on my Chromebook ASUS CM14, although results may vary.
+
+Please don't expect miracles from Windows 11 with 2 GB of RAM. It's a concert, not a resurrection ritual for your PC :')
+
 ## Français
 
 J'adore ces artistes et leurs concerts ! L'idée de cette collection m'est venue pendant une heure de trou au lycée. Je voulais créer des concerts interactifs en 3D, accessibles directement dans un navigateur, même sur des ordinateurs modestes.
@@ -65,6 +71,12 @@ Explorez un concert 3D détaillé avec Pearl et Marina, des caméras fluides, la
 ### Prérequis communs
 
 Ouvrez le builder HTML correspondant, sélectionnez vos dossiers de ressources locales et générez un concert HTML autonome. Un navigateur récent compatible WebGL 2 et Web Audio est recommandé. Tout fonctionne localement, sans serveur ni installation. Les performances dépendent du matériel et du navigateur.
+
+### Performances (et un peu de bon sens)
+
+SP1 a été testé sous Windows 10, Windows 11 et ChromeOS. 8 Go de RAM sont recommandés, pas obligatoires. SP2 a déjà atteint 60 FPS avec le réglage 1080p sur mon Chromebook ASUS CM14, mais les résultats peuvent varier.
+
+Par contre, n'abusez pas avec Windows 11 et 2 Go de RAM. C'est un concert, pas un rituel pour ressusciter votre PC :')
 
 ## License / Licence
 
