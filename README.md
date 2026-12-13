@@ -1,177 +1,81 @@
 # SHIELD Splat Concerts
 
-[English](#english) | [Français](#français) | [Download / Télécharger](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0)
+[English](#english) | [Français](#français) | [Releases](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases)
 
 ## English
 
-**Two stages. One passion.**
+I love these artists and their concerts! The idea for this collection came to me during a free period at high school. I wanted to create interactive 3D concert experiences that could run directly in a browser, even on modest hardware.
 
-| Experience | Status |
-| --- | --- |
-| Splat Sisters Concert (SP1) | Available; major overhaul planned |
-| Off Da Hook Concert (SP2) | Under development; experimental beta |
+### Splat Sisters Concert (SP1)
 
-SP2 requires locally supplied, already prepared SP2 resources and its update. The current beta focuses on one synchronized performance. A recent browser with WebGL 2 and Web Audio support is required. No original resources are distributed. SP2 downloads are not yet published.
+**Available: v1.0.0 | Major overhaul planned**
 
-### Development history
+Enjoy Callie and Marie's seven synchronized performances, explore the plaza, customize your character and adjust the graphics.
 
-The original SP1 experience was developed with ChatGPT over several days. SP2 was developed separately with Codex in approximately 30 minutes, using the configuration reported by the developer as Astra 6.3 with extra-high reasoning effort. SP2 builds on the experience gained from SP1. A major SP1 overhaul is planned.
+- **Development:** ChatGPT, over several days.
+- **Required resources:** your own extracted, ready-to-use SP1 files and update (both required). EUR tested.
+- **Optional:** compatible SP2/SP3 RomFS folders for additional costumes.
 
-### Splat Sisters Concert
+The upcoming overhaul will focus on facial animation, mouth synchronization, camera and musical transitions, and rendering performance.
 
-**The concert is finally here! :D**
+[Download builder](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0) · [Source code](./SHIELD_Splat_Sisters_Concert_1_0_RC5b_GitHub.zip)
 
-Watch and listen to Callie and Marie in an interactive 3D concert, directly in your browser, in HTML format!
+### Off Da Hook Concert (SP2)
 
-I really love the Splat Sisters and their concerts. That's why I wanted to make something where you can enjoy their songs, watch their original choreographies and explore the plaza whenever you want.
+**Under development | Experimental beta**
 
-The original idea came to me during a free period at high school. I was inspired by their concerts and wanted to create my own interactive concert experience. It all started with that idea of mine!
+Explore a detailed 3D concert featuring Pearl and Marina, smooth cameras, character customization and free flight. The current build focuses on one synchronized performance.
 
-This project means a lot to me. I spent a lot of time testing the animations, the mouth synchronization, the costumes and the performance. I wanted their concert to feel as natural as possible, even on less powerful computers.
+- **Development:** Codex, approximately 30 minutes, using the developer's reported Astra 6.3 configuration with extra-high reasoning effort.
+- **Required resources:** your own extracted, ready-to-use SP2 files and update (both required).
+- **Download:** not yet published.
 
-**I came up with the original SP1 idea myself and developed that first experience with ChatGPT.**
+### Common requirements
 
-### Download
-
-[Download the Builder (v1.0.0)](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0)
-
-You only need to download the Builder HTML and open it in your browser. The instructions are included in English and French.
-
-### What can you do?
-
-- Enjoy 7 songs with synchronized choreography and facial animations.
-- Explore the plaza with your own character.
-- Use up to 10 costume packs from SP1, SP2 and SP3.
-- Change costumes during the concert (press M to open the settings).
-- Adjust graphics settings and resolution for your computer.
-
-Everything runs locally. No Wi-Fi required!
-
-### What do you need?
-
-You need the already decrypted and extracted files from your own SP1 Wii U game and its update. Both are required. Only the EUR version has been tested.
-
-If you also own SP2, SP3 or both, you can optionally add their already decrypted and extracted RomFS folders to import more costumes.
-
-The Builder automatically detects the compatible files and creates a single playable HTML file. No extra software or server is needed to run the generated concert.
-
-No game files, keys or decryption tools are provided.
-
-### Performance
-
-I tested the concert on Windows 11 (HP Pavilion), Windows 10 (Thomson) and ChromeOS (Chromebook).
-
-Performance depends on your browser, its WebGL 2 support, your hardware and your graphics settings.
-
-8 GB of RAM is recommended, not a strict minimum. But please don't expect miracles from Windows 11 with 2 GB of RAM! :')
-
-A recent browser with hardware acceleration is recommended. Mobile devices are not officially supported.
-
-### Source code and license
-
-[Download the complete RC5b source package](./SHIELD_Splat_Sisters_Concert_1_0_RC5b_GitHub.zip).
-
-The SHIELD code is licensed under **GPL-3.0-only**. Third-party components retain their own licenses. Full notices are included in the Builder and source package.
-
-See the bilingual disclaimer below.
-
-You are responsible for the HTML generated by this Builder, its use and its distribution. Please do not redistribute protected game resources without permission.
-
-### A little personal note
-
-I made this project because I genuinely enjoy their music and their concerts. I hope you will enjoy it as much as I do.
-
-Thank you for checking out my project!
-
-**Made by Shield-77.**
-
----
+Open the appropriate HTML builder, select your local resource folders and generate a standalone concert HTML. A recent browser with WebGL 2 and Web Audio support is recommended. Everything runs locally, without a server or installation. Performance depends on hardware and browser support.
 
 ## Français
 
-**Deux scènes. Une seule passion.**
+J'adore ces artistes et leurs concerts ! L'idée de cette collection m'est venue pendant une heure de trou au lycée. Je voulais créer des concerts interactifs en 3D, accessibles directement dans un navigateur, même sur des ordinateurs modestes.
 
-| Expérience | Statut |
-| --- | --- |
-| Splat Sisters Concert (SP1) | Disponible ; refonte majeure prévue prochainement |
-| Off Da Hook Concert (SP2) | En cours de développement ; bêta expérimentale |
+### Splat Sisters Concert (SP1)
 
-SP2 nécessite des ressources locales déjà préparées de SP2 et sa mise à jour. La bêta actuelle se concentre sur une prestation synchronisée. Un navigateur récent compatible WebGL 2 et Web Audio est requis. Aucune ressource originale n'est distribuée. Les téléchargements SP2 ne sont pas encore publiés.
+**Disponible : v1.0.0 | Refonte majeure prévue prochainement**
 
-### Historique du développement
+Profitez de sept chansons synchronisées de Callie et Marie, explorez la place, personnalisez votre personnage et adaptez les graphismes.
 
-La première expérience SP1 a été développée avec ChatGPT pendant plusieurs jours. SP2 a été développé séparément avec Codex en environ 30 minutes, avec la configuration indiquée par le développeur : Astra 6.3, effort de raisonnement très élevé. SP2 bénéficie de l'expérience acquise avec SP1. Une refonte majeure de SP1 est prévue.
+- **Développement :** ChatGPT, pendant plusieurs jours.
+- **Ressources nécessaires :** vos propres fichiers SP1 extraits et prêts à l'emploi, ainsi que la mise à jour (les deux sont obligatoires). Version EUR testée.
+- **Facultatif :** dossiers RomFS compatibles de SP2/SP3 pour des costumes supplémentaires.
 
-### Splat Sisters Concert
+La prochaine refonte se concentrera sur les animations faciales, la synchronisation des bouches, les transitions musicales et de caméra, ainsi que les performances graphiques.
 
-**Le concert est enfin disponible ! :D**
+[Télécharger le builder](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0) · [Code source](./SHIELD_Splat_Sisters_Concert_1_0_RC5b_GitHub.zip)
 
-Regardez et écoutez Callie et Marie dans un concert interactif en 3D, directement dans votre navigateur, au format HTML !
+### Off Da Hook Concert (SP2)
 
-J'adore les Splat Sisters et leurs concerts. C'est pour ça que j'ai voulu créer quelque chose qui permette de profiter de leurs chansons, de regarder leurs chorégraphies originales et de se balader sur la place quand on en a envie.
+**En cours de développement | Bêta expérimentale**
 
-L'idée originale m'est venue pendant une heure de trou au lycée. Leurs concerts m'ont inspiré et j'ai eu envie de créer ma propre expérience de concert interactif. Tout est parti de cette idée !
+Explorez un concert 3D détaillé avec Pearl et Marina, des caméras fluides, la personnalisation du personnage et le vol libre. La version actuelle se concentre sur une prestation synchronisée.
 
-Ce projet me tient vraiment à cœur. J'ai passé beaucoup de temps à tester les animations, la synchronisation des bouches, les costumes et les performances. Je voulais que leur concert soit le plus naturel possible, même sur des ordinateurs peu puissants.
+- **Développement :** Codex, environ 30 minutes, avec la configuration Astra 6.3 indiquée par le développeur et un effort de raisonnement très élevé.
+- **Ressources nécessaires :** vos propres fichiers SP2 extraits et prêts à l'emploi, ainsi que la mise à jour (les deux sont obligatoires).
+- **Téléchargement :** pas encore publié.
 
-**L'idée originale de SP1 vient de moi et j'ai développé cette première expérience avec ChatGPT.**
+### Prérequis communs
 
-### Téléchargement
+Ouvrez le builder HTML correspondant, sélectionnez vos dossiers de ressources locales et générez un concert HTML autonome. Un navigateur récent compatible WebGL 2 et Web Audio est recommandé. Tout fonctionne localement, sans serveur ni installation. Les performances dépendent du matériel et du navigateur.
 
-[Télécharger le Builder (v1.0.0)](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0)
+## License / Licence
 
-Il suffit de télécharger le Builder HTML et de l'ouvrir dans votre navigateur. Les instructions sont disponibles en français et en anglais.
+SHIELD code: GPL-3.0-only. Third-party components retain their respective licenses.
 
-### Que peut-on faire ?
-
-- Profiter de 7 chansons avec leurs chorégraphies et animations faciales synchronisées.
-- Explorer la place avec son propre personnage.
-- Utiliser jusqu'à 10 packs de costumes de SP1, SP2 et SP3.
-- Changer de costumes en plein concert (touche M pour accéder aux réglages).
-- Adapter la résolution et les réglages graphiques à son ordinateur.
-
-Tout fonctionne en local. Pas besoin de Wi-Fi !
-
-### De quoi avez-vous besoin ?
-
-Vous devez disposer des fichiers de votre propre jeu SP1 sur Wii U et de sa mise à jour, déjà déchiffrés et extraits. Les deux sont obligatoires. Seule la version EUR a été testée.
-
-Si vous possédez aussi SP2, SP3 ou les deux, vous pouvez ajouter leurs dossiers RomFS déjà déchiffrés et extraits pour importer des costumes supplémentaires. C'est facultatif.
-
-Le Builder détecte automatiquement les fichiers compatibles et génère un seul HTML jouable. Aucun logiciel supplémentaire ni serveur n'est nécessaire pour lancer le concert généré.
-
-Aucun fichier de jeu, aucune clé ni aucun outil de déchiffrement n'est fourni.
-
-### Performances
-
-J'ai testé le concert sous Windows 11 (HP Pavilion), Windows 10 (Thomson) et ChromeOS (Chromebook).
-
-Les performances dépendent de votre navigateur, de sa prise en charge de WebGL 2, de votre matériel et des réglages graphiques.
-
-8 Go de RAM sont recommandés, ce n'est pas un minimum obligatoire. Mais n'abusez pas non plus avec un Windows 11 et 2 Go de RAM ! :')
-
-Un navigateur récent avec accélération graphique est recommandé. Les appareils mobiles ne sont pas officiellement pris en charge.
-
-### Code source et licence
-
-[Télécharger les sources complètes RC5b](./SHIELD_Splat_Sisters_Concert_1_0_RC5b_GitHub.zip).
-
-Le code SHIELD est sous licence **GPL-3.0-only**. Les composants tiers conservent leurs licences respectives. Les notices complètes sont incluses dans le Builder et les sources.
-
-Vous êtes responsable du HTML généré par ce Builder, de son utilisation et de sa distribution. Ne redistribuez pas de ressources protégées sans autorisation.
-
-### Un petit mot personnel
-
-J'ai créé ce projet parce que j'aime vraiment leurs musiques et leurs concerts. J'espère que vous l'apprécierez autant que moi.
-
-Merci de vous intéresser à mon projet !
-
-**Créé par Shield-77.** 
-
----
+Code SHIELD : GPL-3.0-only. Les composants tiers conservent leurs licences respectives.
 
 ## Disclaimer / Avertissement
 
-Independent, unofficial fan project. Not affiliated with or endorsed by the original rights holders. All original game resources remain the property of their respective rights holders.
+Independent, unofficial fan project, not affiliated with or endorsed by the original rights holders. Only code and builder tools are distributed. No original game resources, keys or decryption tools are provided. Use your own lawfully obtained resources and do not redistribute protected content without permission.
 
-Projet communautaire indépendant et non officiel, sans affiliation avec l'éditeur du jeu. Les ressources originales restent la propriété de leurs ayants droit respectifs.
+Projet de fans indépendant et non officiel, sans affiliation ni approbation des ayants droit. Seuls le code et les outils de génération sont distribués. Aucune ressource originale, clé ou outil de déchiffrement n'est fourni. Utilisez vos propres ressources obtenues légalement et ne redistribuez pas de contenu protégé sans autorisation.
+
+**Made with passion by Shield-77.**
