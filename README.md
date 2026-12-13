@@ -13,6 +13,10 @@
 
 SP2 requires locally supplied, already prepared SP2 resources and its update. The current beta focuses on one synchronized performance. A recent browser with WebGL 2 and Web Audio support is required. No original resources are distributed. SP2 downloads are not yet published.
 
+### Development history
+
+The original SP1 experience was developed with ChatGPT over several days. SP2 was developed separately with Codex in approximately 30 minutes, using the configuration reported by the developer as Astra 6.3 with extra-high reasoning effort. SP2 builds on the experience gained from SP1. A major SP1 overhaul is planned.
+
 ### Splat Sisters Concert
 
 **The concert is finally here! :D**
@@ -25,7 +29,7 @@ The original idea came to me during a free period at high school. I was inspired
 
 This project means a lot to me. I spent a lot of time testing the animations, the mouth synchronization, the costumes and the performance. I wanted their concert to feel as natural as possible, even on less powerful computers.
 
-**I came up with the idea myself and developed the project with ChatGPT. No Codex, no Claude, no Gemini, just ChatGPT.**
+**I came up with the original SP1 idea myself and developed that first experience with ChatGPT.**
 
 ### Download
 
@@ -94,6 +98,10 @@ Thank you for checking out my project!
 
 SP2 nécessite des ressources locales déjà préparées de SP2 et sa mise à jour. La bêta actuelle se concentre sur une prestation synchronisée. Un navigateur récent compatible WebGL 2 et Web Audio est requis. Aucune ressource originale n'est distribuée. Les téléchargements SP2 ne sont pas encore publiés.
 
+### Historique du développement
+
+La première expérience SP1 a été développée avec ChatGPT pendant plusieurs jours. SP2 a été développé séparément avec Codex en environ 30 minutes, avec la configuration indiquée par le développeur : Astra 6.3, effort de raisonnement très élevé. SP2 bénéficie de l'expérience acquise avec SP1. Une refonte majeure de SP1 est prévue.
+
 ### Splat Sisters Concert
 
 **Le concert est enfin disponible ! :D**
@@ -106,7 +114,7 @@ L'idée originale m'est venue pendant une heure de trou au lycée. Leurs concert
 
 Ce projet me tient vraiment à cœur. J'ai passé beaucoup de temps à tester les animations, la synchronisation des bouches, les costumes et les performances. Je voulais que leur concert soit le plus naturel possible, même sur des ordinateurs peu puissants.
 
-**L'idée vient de moi et j'ai développé ce projet avec ChatGPT. Pas de Codex, pas de Claude, pas de Gemini, juste ChatGPT.**
+**L'idée originale de SP1 vient de moi et j'ai développé cette première expérience avec ChatGPT.**
 
 ### Téléchargement
 
