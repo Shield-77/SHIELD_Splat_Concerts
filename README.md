@@ -12,7 +12,7 @@ I love these artists and their concerts! The idea for this collection came to me
 
 Enjoy Callie and Marie's seven synchronized performances, explore the plaza, customize your character and adjust the graphics.
 
-- **Development:** ChatGPT, three weeks of internal development.
+- **Development:** ChatGPT (Sol 6.2, high reasoning effort), three weeks of internal development.
 - **Required resources:** your own extracted, ready-to-use SP1 files and update (both required). EUR tested.
 - **Optional:** compatible SP2/SP3 RomFS folders for additional costumes.
 
@@ -50,7 +50,7 @@ J'adore ces artistes et leurs concerts ! L'idée de cette collection m'est venue
 
 Profitez de sept chansons synchronisées de Callie et Marie, explorez la place, personnalisez votre personnage et adaptez les graphismes.
 
-- **Développement :** ChatGPT, trois semaines de développement en interne.
+- **Développement :** ChatGPT (Sol 6.2, effort de raisonnement élevé), trois semaines de développement en interne.
 - **Ressources nécessaires :** vos propres fichiers SP1 extraits et prêts à l'emploi, ainsi que la mise à jour (les deux sont obligatoires). Version EUR testée.
 - **Facultatif :** dossiers RomFS compatibles de SP2/SP3 pour des costumes supplémentaires.
 
