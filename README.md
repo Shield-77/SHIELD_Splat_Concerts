@@ -68,7 +68,7 @@ I made this project because I genuinely enjoy their music and their concerts. I 
 
 Thank you for checking out my project!
 
-**Made by Shield-77.** 🦑
+**Made by Shield-77.**
 
 ---
 
