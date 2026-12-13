@@ -1,8 +1,19 @@
-# SHIELD Splat Concert
+# SHIELD Splat Concerts
 
-[English](#english) | [Français](#français) | [Download / Télécharger](https://github.com/Shield-77/Splat_Sisters_Concert/releases/tag/v1.0.0)
+[English](#english) | [Français](#français) | [Download / Télécharger](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0)
 
 ## English
+
+**Two stages. One passion.**
+
+| Experience | Status |
+| --- | --- |
+| Splat Sisters Concert (SP1) | Available; major overhaul planned |
+| Off Da Hook Concert (SP2) | Under development; experimental beta |
+
+SP2 requires locally supplied, already prepared SP2 resources and its update. The current beta focuses on one synchronized performance. A recent browser with WebGL 2 and Web Audio support is required. No original resources are distributed. SP2 downloads are not yet published.
+
+### Splat Sisters Concert
 
 **The concert is finally here! :D**
 
@@ -18,7 +29,7 @@ This project means a lot to me. I spent a lot of time testing the animations, th
 
 ### Download
 
-[Download the Builder (v1.0.0)](https://github.com/Shield-77/Splat_Sisters_Concert/releases/tag/v1.0.0)
+[Download the Builder (v1.0.0)](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0)
 
 You only need to download the Builder HTML and open it in your browser. The instructions are included in English and French.
 
@@ -74,6 +85,17 @@ Thank you for checking out my project!
 
 ## Français
 
+**Deux scènes. Une seule passion.**
+
+| Expérience | Statut |
+| --- | --- |
+| Splat Sisters Concert (SP1) | Disponible ; refonte majeure prévue prochainement |
+| Off Da Hook Concert (SP2) | En cours de développement ; bêta expérimentale |
+
+SP2 nécessite des ressources locales déjà préparées de SP2 et sa mise à jour. La bêta actuelle se concentre sur une prestation synchronisée. Un navigateur récent compatible WebGL 2 et Web Audio est requis. Aucune ressource originale n'est distribuée. Les téléchargements SP2 ne sont pas encore publiés.
+
+### Splat Sisters Concert
+
 **Le concert est enfin disponible ! :D**
 
 Regardez et écoutez Callie et Marie dans un concert interactif en 3D, directement dans votre navigateur, au format HTML !
@@ -88,7 +110,7 @@ Ce projet me tient vraiment à cœur. J'ai passé beaucoup de temps à tester le
 
 ### Téléchargement
 
-[Télécharger le Builder (v1.0.0)](https://github.com/Shield-77/Splat_Sisters_Concert/releases/tag/v1.0.0)
+[Télécharger le Builder (v1.0.0)](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/v1.0.0)
 
 Il suffit de télécharger le Builder HTML et de l'ouvrir dans votre navigateur. Les instructions sont disponibles en français et en anglais.
 
@@ -142,6 +164,6 @@ Merci de vous intéresser à mon projet !
 
 ## Disclaimer / Avertissement
 
-Independent, unofficial fan project. Not affiliated with Nintendo. All original game resources remain the property of their respective rights holders.
+Independent, unofficial fan project. Not affiliated with or endorsed by the original rights holders. All original game resources remain the property of their respective rights holders.
 
 Projet communautaire indépendant et non officiel, sans affiliation avec l'éditeur du jeu. Les ressources originales restent la propriété de leurs ayants droit respectifs.
