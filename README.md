@@ -74,7 +74,7 @@ Ouvrez le builder HTML correspondant, sélectionnez vos dossiers de ressources l
 
 ### Performances (et un peu de bon sens)
 
-SP1 a été testé sous Windows 10, Windows 11 et ChromeOS. 8 Go de RAM sont recommandés, pas obligatoires. SP2 a déjà atteint 60 FPS avec le réglage 1080p sur mon Chromebook ASUS CM14, mais les résultats peuvent varier.
+SP1 a été testé sous Windows 10, Windows 11 et ChromeOS. 8 Go de RAM sont recommandés, pas obligatoires. SP2 a déjà atteint 55 FPS avec le réglage 1080p sur mon Chromebook ASUS CM14, mais les résultats peuvent varier.
 
 Par contre, n'abusez pas avec Windows 11 et 2 Go de RAM. C'est un concert, pas un rituel pour ressusciter votre PC :')
 
