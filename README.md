@@ -58,7 +58,7 @@ La prochaine refonte se concentrera sur les animations faciales, la synchronisat
 
 Explorez un concert 3D détaillé avec Pearl et Marina, des caméras fluides, la personnalisation du personnage et le vol libre. La version actuelle se concentre sur une prestation synchronisée.
 
-- **Développement :** Codex, environ 30 minutes, avec la configuration Astra 6.3 indiquée par le développeur et un effort de raisonnement très élevé.
+- **Développement :** Codex, environ 30 minutes, avec la configuration Astra 6.3 et un effort de raisonnement très élevé.
 - **Ressources nécessaires :** vos propres fichiers SP2 extraits et prêts à l'emploi, ainsi que la mise à jour (les deux sont obligatoires).
 - **Téléchargement :** pas encore publié.
 
