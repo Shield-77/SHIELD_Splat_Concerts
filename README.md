@@ -136,7 +136,7 @@ J'ai créé ce projet parce que j'aime vraiment leurs musiques et leurs concerts
 
 Merci de vous intéresser à mon projet !
 
-**Créé par Shield-77.** 🦑
+**Créé par Shield-77.** 
 
 ---
 
