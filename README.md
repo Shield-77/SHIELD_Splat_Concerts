@@ -1,4 +1,4 @@
-# SHIELD Splat Sisters Concert
+# SHIELD Splat Concert
 
 [English](#english) | [Français](#français) | [Download / Télécharger](https://github.com/Shield-77/Splat_Sisters_Concert/releases/tag/v1.0.0)
 
