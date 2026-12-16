@@ -22,13 +22,13 @@ The upcoming overhaul will focus on facial animation, mouth synchronization, cam
 
 ### Off Da Hook Concert (SP2)
 
-**Under development | Experimental beta**
+**Available: v2.3 Beta**
 
-Explore a detailed 3D concert featuring Pearl and Marina, smooth cameras, character customization and free flight. The current build focuses on one synchronized performance.
+Explore a detailed 3D concert featuring Pearl and Marina, smooth cameras, character customization and free flight. The current release features four musical performances, the original Color Pulse choreography, adapted DLC animations for the remaining performances, and continuous playback with seamless transitions.
 
 - **Development:** Codex, approximately 30 minutes, using the developer's reported Astra 6.3 configuration with extra-high reasoning effort.
-- **Required resources:** your own extracted, ready-to-use SP2 files and update (both required).
-- **Download:** not yet published.
+- **Required resources:** your own extracted, ready-to-use SP2 files and update (both required). Octo Expansion is optional.
+- **Download:** [v2.3 Beta HTML builder](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/sp2-v2.3-beta). Fully offline.
 
 ### Common requirements
 
@@ -60,13 +60,13 @@ La prochaine refonte se concentrera sur les animations faciales, la synchronisat
 
 ### Off Da Hook Concert (SP2)
 
-**En cours de développement | Bêta expérimentale**
+**Disponible : v2.3 Bêta**
 
-Explorez un concert 3D détaillé avec Pearl et Marina, des caméras fluides, la personnalisation du personnage et le vol libre. La version actuelle se concentre sur une prestation synchronisée.
+Explorez un concert 3D détaillé avec Pearl et Marina, des caméras fluides, la personnalisation du personnage et le vol libre. La version actuelle propose quatre prestations musicales, la chorégraphie originale de Color Pulse, des animations du DLC adaptées pour les autres prestations et une lecture continue avec des transitions fluides.
 
 - **Développement :** Codex, environ 30 minutes, avec la configuration Astra 6.3 et un effort de raisonnement très élevé.
-- **Ressources nécessaires :** vos propres fichiers SP2 extraits et prêts à l'emploi, ainsi que la mise à jour (les deux sont obligatoires).
-- **Téléchargement :** pas encore publié.
+- **Ressources nécessaires :** vos propres fichiers SP2 extraits et prêts à l'emploi, ainsi que la mise à jour (les deux sont obligatoires). Octo Expansion est facultatif.
+- **Téléchargement :** [builder HTML v2.3 Bêta](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/sp2-v2.3-beta). Fonctionne entièrement hors ligne.
 
 ### Prérequis communs
 
