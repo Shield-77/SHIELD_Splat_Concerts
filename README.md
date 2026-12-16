@@ -26,7 +26,7 @@ The upcoming overhaul will focus on facial animation, mouth synchronization, cam
 
 Explore a detailed 3D concert featuring Pearl and Marina, smooth cameras, character customization and free flight. The current release features four musical performances, the original Color Pulse choreography, adapted DLC animations for the remaining performances, and continuous playback with seamless transitions.
 
-- **Development:** Codex, approximately 30 minutes, using the developer's reported Astra 6.3 configuration with extra-high reasoning effort.
+- **Development:** Codex, approximately 30 minutes, using Astra 6.3 configuration with extra-high reasoning effort.
 - **Required resources:** your own extracted, ready-to-use SP2 files and update (both required). Octo Expansion is optional.
 - **Download:** [v2.3 Beta HTML builder](https://github.com/Shield-77/SHIELD_Splat_Concerts/releases/tag/sp2-v2.3-beta). Fully offline.
 
